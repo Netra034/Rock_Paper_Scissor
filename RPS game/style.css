@@ -1,0 +1,20 @@
+body {
+  text-align: center;
+  background: linear-gradient(135deg, #2193b0, #6dd5ed);
+  height: 100vh;
+  font-family: Arial;
+  color: white;
+}
+
+.game button {
+  padding: 15px 25px;
+  font-size: 18px;
+  margin: 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.game button:hover {
+  transform: scale(1.1);
+}
